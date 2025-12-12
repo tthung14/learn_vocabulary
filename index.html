@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Trang học từ vựng — Flashcards & Quiz</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <h1>Trang học từ vựng — Flashcards & Quiz</h1>
+      <div class="small">Dán danh sách (mỗi dòng: <code>Từ: nghĩa</code>) rồi nhấn "Nhập"</div>
+    </header>
+
+    <div class="grid">
+      <div class="panel">
+        <label class="small">Danh sách từ (ví dụ: <code>Cache: bộ nhớ đệm</code>)</label>
+        <textarea id="input" placeholder="Dán các dòng từ: nghĩa ở đây"></textarea>
+        <div class="controls">
+          <button id="parseBtn">Nhập và Phân tích</button>
+          <button id="startFlash" class="ghost">Bắt đầu Flashcards</button>
+          <button id="startQuiz" class="ghost">Bắt đầu Quiz</button>
+          <button id="exportBtn" class="ghost">Lưu vào Local</button>
+          <button id="clearBtn" class="ghost">Xóa</button>
+        </div>
+        <div class="meta" id="meta"></div>
+
+        <hr class="divider">
+        <div id="listArea" class="small"></div>
+        <div class="footer">Phím tắt: ←/→ lật qua lại, Space: lật thẻ, Enter: tiếp / kiểm tra</div>
+      </div>
+
+      <div class="panel">
+        <div id="stage">
+          <div id="emptyMsg" class="small">Chưa có bộ từ. Hãy dán và nhấn <strong>Nhập và Phân tích</strong>.</div>
+
+          <div id="flash" style="display:none">
+            <div class="card flashcard" id="cardFront">Từ</div>
+            <div class="flash-controls">
+              <button id="prevBtn" class="ghost">← Trước</button>
+              <button id="flipBtn">Lật (Space)</button>
+              <button id="nextBtn" class="ghost">Sau →</button>
+              <button id="knownBtn" class="ghost">Đã nhớ</button>
+            </div>
+            <div class="meta" id="flashMeta"></div>
+          </div>
+
+          <div id="quiz" style="display:none">
+            <div class="small" id="quizQ">Câu hỏi</div>
+            <div class="quiz-options" id="options"></div>
+            <div class="meta" id="quizMeta"></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script src="main.js"></script>
+</body>
+</html>
