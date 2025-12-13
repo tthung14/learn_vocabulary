@@ -1,25 +1,174 @@
-:root{--bg:#0f1724;--card:#0b1220;--accent:#06b6d4;--muted:#94a3b8;--glass:rgba(255,255,255,0.04)}
-*{box-sizing:border-box}
-body{font-family:Inter, system-ui, Arial; margin:0; background:linear-gradient(180deg,#071022 0%, #08162a 100%); color:#e6eef6; min-height:100vh}
-.wrap{max-width:1000px;margin:28px auto;padding:20px}
-header{display:flex;align-items:center;gap:16px}
-header h1{font-size:20px;margin:0}
-.grid{display:grid;grid-template-columns:1fr 360px;gap:18px;margin-top:18px}
-.panel{background:var(--card);border-radius:12px;padding:14px;box-shadow:0 6px 18px rgba(2,6,23,0.6)}
-textarea{width:100%;height:180px;border-radius:8px;padding:12px;border:1px solid var(--glass);background:transparent;color:inherit;resize:vertical}
-.row{display:flex;gap:8px;align-items:center}
-button{background:var(--accent);border:0;color:#052025;padding:8px 12px;border-radius:8px;cursor:pointer}
-button.ghost{background:transparent;border:1px solid var(--glass);color:var(--muted)}
-.small{font-size:13px;color:var(--muted)}
-ul{padding-left:18px}
-.card{height:160px;border-radius:10px;display:flex;align-items:center;justify-content:center;text-align:center;padding:18px;font-size:20px}
-.flashcard{background:linear-gradient(180deg, rgba(255,255,255,0.02), rgba(255,255,255,0.01));border:1px solid rgba(255,255,255,0.04)}
-.controls, .flash-controls{display:flex;gap:8px;flex-wrap:wrap;margin-top:10px}
-.meta{display:flex;gap:10px;align-items:center;color:var(--muted);font-size:13px;margin-top:8px}
-.quiz-options{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-top:12px}
-.option{padding:10px;border-radius:8px;border:1px solid var(--glass);cursor:pointer}
-.correct{outline:3px solid rgba(6,182,212,0.18)}
-.wrong{outline:3px solid rgba(255,80,80,0.14)}
-.footer{margin-top:18px;color:var(--muted);font-size:13px}
-.divider{border:none;border-top:1px solid rgba(255,255,255,0.03);margin:12px 0}
-@media(max-width:880px){.grid{grid-template-columns:1fr}}
+:root {
+    --bg: #0f1724;
+    --card: #0b1220;
+    --accent: #06b6d4;
+    --muted: #94a3b8;
+    --glass: rgba(255, 255, 255, 0.04)
+}
+
+* {
+    box-sizing: border-box
+}
+
+body {
+    font-family: Inter, system-ui, Arial;
+    margin: 0;
+    background: linear-gradient(180deg, #071022 0%, #08162a 100%);
+    color: #e6eef6;
+    min-height: 100vh
+}
+
+.wrap {
+    max-width: 1000px;
+    margin: 28px auto;
+    padding: 20px
+}
+
+header {
+    display: flex;
+    align-items: center;
+    gap: 16px
+}
+
+header h1 {
+    font-size: 20px;
+    margin: 0
+}
+
+.grid {
+    display: grid;
+    grid-template-columns: 1fr 360px;
+    gap: 18px;
+    margin-top: 18px
+}
+
+.panel {
+    background: var(--card);
+    border-radius: 12px;
+    padding: 14px;
+    box-shadow: 0 6px 18px rgba(2, 6, 23, 0.6)
+}
+
+textarea {
+    width: 100%;
+    height: 180px;
+    border-radius: 8px;
+    padding: 12px;
+    border: 1px solid var(--glass);
+    background: transparent;
+    color: inherit;
+    resize: vertical
+}
+
+.row {
+    display: flex;
+    gap: 8px;
+    align-items: center
+}
+
+button {
+    background: var(--accent);
+    border: 0;
+    color: #052025;
+    padding: 8px 12px;
+    border-radius: 8px;
+    cursor: pointer
+}
+
+button.ghost {
+    background: transparent;
+    border: 1px solid var(--glass);
+    color: var(--muted)
+}
+
+.small {
+    font-size: 13px;
+    color: var(--muted)
+}
+
+ul {
+    padding-left: 18px
+}
+
+.card {
+    height: 160px;
+    border-radius: 10px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    padding: 18px;
+    font-size: 20px
+}
+
+.flashcard {
+    background: linear-gradient(180deg, rgba(255, 255, 255, 0.02), rgba(255, 255, 255, 0.01));
+    border: 1px solid rgba(255, 255, 255, 0.04)
+}
+
+.controls,
+.flash-controls {
+    display: flex;
+    gap: 8px;
+    flex-wrap: wrap;
+    margin-top: 10px
+}
+
+.meta {
+    display: flex;
+    gap: 10px;
+    align-items: center;
+    color: var(--muted);
+    font-size: 13px;
+    margin-top: 8px
+}
+
+.quiz-options {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 8px;
+    margin-top: 12px
+}
+
+.option {
+    padding: 10px;
+    border-radius: 8px;
+    border: 1px solid var(--glass);
+    cursor: pointer
+}
+
+.correct {
+    outline: 3px solid rgba(6, 182, 212, 0.18)
+}
+
+.wrong {
+    outline: 3px solid rgba(255, 80, 80, 0.14)
+}
+
+.footer {
+    margin-top: 18px;
+    color: var(--muted);
+    font-size: 13px
+}
+
+#creator {
+    font-weight: 700;
+    font-size: 15px;
+    color: #ff4d4d; /* màu nổi */
+    text-align: center;
+    letter-spacing: 1px;
+    text-shadow: 0 0 6px rgba(255, 77, 77, 0.6);
+    animation: glow 2s infinite alternate;
+}
+
+.divider {
+    border: none;
+    border-top: 1px solid rgba(255, 255, 255, 0.03);
+    margin: 12px 0
+}
+
+@media(max-width:880px) {
+    .grid {
+        grid-template-columns: 1fr
+    }
+}
